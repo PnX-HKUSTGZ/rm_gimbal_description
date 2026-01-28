@@ -9,7 +9,7 @@ RoboMaster 视觉自瞄系统所需的 URDF
 
 单位和方向请参考 https://www.ros.org/reps/rep-0103.html
 
-odom: 以云台中心为原点的惯性系
+odom_aim: 以云台中心为原点的惯性系
 
 gimbal_joint: 描述云台到Odom系旋转关系，包括pitch和yaw，由电控发送获得
 
